@@ -1,7 +1,7 @@
 <img width="217" height="223" alt="Screenshot 2026-11-21 at 3 54 03 PM" src="https://github.com/user-attachments/assets/a3f2843e-8d8a-4d08-a443-c0dc8cb8b111" />
 
 
-## before you begin reading please note that this Chatbot's API has been removed from the web preview (that means it won't work if you send it requests), you may clone the repo and use it with your own API. Thanks
+## 🚩before you begin reading please note that this Chatbot's API has been removed from the web preview (that means it won't work if you send it requests), you may clone the repo and use it with your own API. Thanks
 
 
 # Clanker
